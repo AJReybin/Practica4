@@ -1,0 +1,24 @@
+# Android Studio / IDEA
+*.iml
+.idea/
+# Si trabajas en equipo y quieren mantener el mismo estilo de código, 
+# descomenta la siguiente línea:
+# !.idea/codeStyles/
+
+# Gradle y Builds
+.gradle/
+build/
+/captures
+.externalNativeBuild
+.cxx
+
+# Secretos y Configuración Local (¡Nunca subas esto!)
+local.properties
+*.jks
+*.keystore
+*.apk
+*.aar
+
+# Sistema Operativo
+.DS_Store
+Thumbs.db
